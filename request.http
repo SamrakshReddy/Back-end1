@@ -1,0 +1,56 @@
+###Read all the users
+GET http://localhost:4000/user-api/users
+
+###
+POST http://localhost:4000/user-api/user
+Content-Type: application/json
+
+{
+  "username":"samraksh",
+  "password":"Reddy@123",
+  "age": 20
+}
+
+###Update user by id
+PUT http://localhost:4000/user-api/users/697f81e3bd19db29597a4a5f
+Content-Type: application/json
+
+{
+  "username":"samraksh",
+  "password":"Reddy@123",
+  "age":22
+}
+
+###Delete user by id
+DELETE http://localhost:4000/user-api/users/697f81e3bd19db29597a4a5f
+
+
+
+
+
+###Read all the products
+GET http://localhost:4000/product-api/products
+
+###create
+POST http://localhost:4000/product-api/product
+Content-Type: application/json
+
+{
+  "ProductName": "Laptop",
+  "ProductBrand": "Lenovo"
+}
+
+
+###update product by id
+PUT http://localhost:4000/product-api/products/697f85049daac88622a17681
+Content-Type: application/json
+
+{
+  "ProductName": "Tablet",
+  "ProductBrand": "Samsung"
+}
+
+###Delete product by id
+DELETE http://localhost:4000/product-api/products/697f851d9daac88622a17687
+
+

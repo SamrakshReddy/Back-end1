@@ -1,0 +1,18 @@
+1.GENERAT PACKAGE.JSON
+        nmp init -y
+
+2.create server.js
+ 
+3.install,import "express" and create HTTP server assign port
+
+## connect MongoDB database
+
+        REST API  -----> mongodb native driver ----> MongoDB
+
+
+connection db is a blocking operation
+
+a.isntall mongoose and connect to mongodb server
+create schema of resourse - schema means blueprint of the document
+create model of the schema
+perform db operation on that model
