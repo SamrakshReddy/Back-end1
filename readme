@@ -16,3 +16,7 @@ a.isntall mongoose and connect to mongodb server
 create schema of resourse - schema means blueprint of the document
 create model of the schema
 perform db operation on that model
+
+
+validation  of schemas is done during the insertion or updation
+

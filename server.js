@@ -2,12 +2,14 @@ import exp from "express";
 import mongoose from "mongoose";
 import { userApp } from "./APIs/userapi.js";
 import { productApp } from "./APIs/productapi.js";
+import cookieParser from "cookie-parser";
 
-
-const app = exp();
-const port = 4000;
+        const app = exp();
+        const port = 4000;
 //Middleware to parse JSON
 app.use(exp.json());
+//add cookieParser middleware
+app.use(cookieParser())
 //Mount user routes
 app.use("/user-api",userApp);
 //Mount product routes
